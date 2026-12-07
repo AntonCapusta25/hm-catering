@@ -14,8 +14,7 @@ const COLORS = {
 }
 
 const EMPLOYEES = [
-  'khaylanlalla35@gmail.com',
-  'walid_sabihi@outlook.com'
+  'khaylanlalla35@gmail.com'
 ]
 
 export async function processPendingBookingEmails() {
@@ -78,7 +77,7 @@ export async function processPendingBookingEmails() {
 
     // Assigned employee
     const assignedEmployee = EMPLOYEES[(submissionCount || 0) % EMPLOYEES.length]
-    const assignedName = assignedEmployee.includes('khaylan') ? 'Khaylan' : 'Walid'
+    const assignedName = 'Khaylan'
 
     // Clean display message for email rendering
     const displayMessage = rawMsg

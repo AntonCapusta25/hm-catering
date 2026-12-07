@@ -41,8 +41,7 @@ export async function GET(request: NextRequest) {
     };
 
     const employees = [
-      'khaylanlalla35@gmail.com',
-      'walid_sabihi@outlook.com'
+      'khaylanlalla35@gmail.com'
     ];
 
     const results = []
@@ -52,7 +51,7 @@ export async function GET(request: NextRequest) {
       
       // Determine assigned employee (simplified for bulk)
       const assignedEmployee = employees[i % employees.length]
-      const assignedName = assignedEmployee.includes('khaylan') ? 'Khaylan' : 'Walid'
+      const assignedName = 'Khaylan'
 
       const subject = `🔄 [RESYNC] Private Chef Request: ${booking.name}`
 
